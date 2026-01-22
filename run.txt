@@ -1,0 +1,2 @@
+yolo task=detect mode=predict model=models/pothole.pt source=videos/test_road.mp4 conf=0.10 imgsz=960
+streamlit run app.py

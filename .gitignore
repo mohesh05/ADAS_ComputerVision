@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Streamlit cache
+.streamlit/
+
+# YOLO runs output
+runs/
+
+# Temp files
+temp_video.mp4
+
+# Model weights (optional - keep pothole.pt if you want)
+*.pt
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
